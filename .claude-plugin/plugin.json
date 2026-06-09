@@ -1,0 +1,6 @@
+{
+  "name": "pin-precedence-poc",
+  "version": "0.1.0",
+  "description": "Commit-field marker plugin for precedence testing.",
+  "author": {"name": "PoC"}
+}

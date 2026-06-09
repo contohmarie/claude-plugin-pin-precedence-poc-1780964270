@@ -1,4 +1,4 @@
 ---
 name: pin-precedence
 ---
-COMMIT_FIELD_MARKER_A
+SHA_FIELD_MARKER_B
